@@ -494,6 +494,27 @@ section{position:relative;z-index:1;padding:110px 5%;}
 }
 .stat-desc{font-family:'Share Tech Mono',monospace;font-size:0.62rem;color:var(--ash);letter-spacing:3px;margin-top:12px;}
 
+.thm-frame{
+  margin-top:22px;background:var(--ink);color:var(--paper);
+  border:2px solid var(--ink);box-shadow:8px 8px 0 var(--accent);
+  transition:transform 0.25s,box-shadow 0.25s;
+}
+.thm-frame:hover{transform:translate(-3px,-3px);box-shadow:11px 11px 0 var(--accent);}
+.thm-head{
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+  padding:12px 18px;border-bottom:1px solid rgba(242,239,233,0.18);
+  font-family:'Share Tech Mono',monospace;font-size:0.62rem;letter-spacing:3px;
+}
+.thm-live{display:flex;align-items:center;gap:8px;color:var(--faint);}
+.thm-body{display:flex;justify-content:center;padding:22px 14px;max-width:100%;overflow:hidden;}
+.thm-body iframe,.thm-body>*{max-width:100%;}
+.thm-foot{
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+  padding:11px 18px;border-top:1px solid rgba(242,239,233,0.18);
+  font-family:'Instrument Serif',serif;font-style:italic;font-size:1rem;color:var(--faint);
+}
+.thm-foot a{font-family:'Share Tech Mono',monospace;font-style:normal;font-size:0.6rem;letter-spacing:2px;color:var(--paper);text-decoration:none;border-bottom:1.5px solid var(--accent);white-space:nowrap;}
+.thm-foot a:hover{background:var(--accent);}
 #skills{border-bottom:1px solid var(--line);}
 .skills-grid{
   display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px;
@@ -991,6 +1012,11 @@ footer{
           <div class="stat-num" data-count="30">0</div>
           <div class="stat-desc">SYSTEMS SECURED</div>
         </div>
+      </div>
+      <div class="thm-frame reveal">
+        <div class="thm-head"><span>TRYHACKME // VERIFIED</span><span class="thm-live"><span class="status-dot"></span>LIVE</span></div>
+        <div class="thm-body"><script src="https://tryhackme.com/badge/t/296c6e39e4ea78cbcb77a6298d6bb3867f41624e2aff05040fab4bfe9fa9e879251490ad97845d03a463fe62fa580519?theme=dark"></script></div>
+        <div class="thm-foot"><span>&gt; rooms cleared, one flag at a time</span><a href="https://tryhackme.com/p/MohammadSalem" target="_blank" rel="noopener">PROFILE ↗</a></div>
       </div>
     </div>
   </div>
